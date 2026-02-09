@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background-color: #d35400;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigation */
+nav {
+    background-color: #333;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f39c12;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #f6e58d;
+    padding: 60px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 32px;
+}
+
+/* Menu Section */
+.menu {
+    padding: 40px;
+    text-align: center;
+}
+
+.menu-item {
+    border: 1px solid #ddd;
+    margin: 15px auto;
+    padding: 20px;
+    width: 300px;
+    border-radius: 5px;
+}
+
+.menu-item span {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
